@@ -19,3 +19,19 @@ I would use a spindle module that would fit onto a z actuator and all motors wou
 ![PXL_20251007_211941341.jpg](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6OTc1LCJwdXIiOiJibG9iX2lkIn19--27b4ab350b98bbdc50cb417d0d5f7109a74a43fc/PXL_20251007_211941341.jpg)
   
 
+## 10/9/2025 - Parts Research   
+
+## BOM Research
+I spent some time researching possible suppliers that could get me my parts for the cheapest and found places like stepperonline and taobao to be really good. I also planned out the very specific parts like couplers and specific size/pitch leadscrews.
+
+I was also researching the structural integrity of my frame and got external advice from my teacher on what size extrusion worked the best. 2020 seemed perfect to do the job but may be flexible. The z axis had to hold the z axis module and manage the heavy spindle's forces. 
+![image.png](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTMwNCwicHVyIjoiYmxvYl9pZCJ9fQ==--0dc049e6b33ff6b004a1b4790c2caf66b75591bb/image.png)
+
+
+## Upcycling for Parts
+Luckily, I was able to be graciously donated parts from a broken ender 3 printer that my school doesn't use anymore, and the aluminum extrusion from is perfect in size for my application, as well as the power supply. 
+This would lift some burden off of my BOM as aluminum extrusion costs and fees add up when buying them made to order.
+![PXL_20251009_234948724.jpg](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTMwNSwicHVyIjoiYmxvYl9pZCJ9fQ==--57ca2d69a8b9766a9290069292ccbb175fcc8c98/PXL_20251009_234948724.jpg)
+
+  
+
